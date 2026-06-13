@@ -1,0 +1,10 @@
+export const TILE_SIZE = 32;
+export const CHUNK_SIZE = 16;
+export const CHUNK_PIXEL_SIZE = TILE_SIZE * CHUNK_SIZE;
+export const LOAD_RADIUS_IN_CHUNKS = 2; // 2 autour du joueur = carré de 5 x 5 chunks
+export const WORLD_CHUNKS_WIDTH = 200;
+export const WORLD_CHUNKS_HEIGHT = 200;
+export const WORLD_TILES_WIDTH = WORLD_CHUNKS_WIDTH * CHUNK_SIZE;
+export const WORLD_TILES_HEIGHT = WORLD_CHUNKS_HEIGHT * CHUNK_SIZE;
+export const WORLD_PIXEL_WIDTH = WORLD_TILES_WIDTH * TILE_SIZE;
+export const WORLD_PIXEL_HEIGHT = WORLD_TILES_HEIGHT * TILE_SIZE;

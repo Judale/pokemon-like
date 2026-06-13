@@ -1,0 +1,43 @@
+{
+  "id": "overworld",
+  "tileSize": 32,
+  "chunkSize": 16,
+  "worldChunks": {
+    "width": 200,
+    "height": 200
+  },
+  "spawn": {
+    "tileX": 1608,
+    "tileY": 1608
+  },
+  "tilesets": [
+    {
+      "id": "tree",
+      "imageKey": "tiles-tree",
+      "imagePath": "/assets/tilesets/tree-transparent-32.png",
+      "firstGid": 1,
+      "tileCount": 160
+    },
+    {
+      "id": "dirt",
+      "imageKey": "tiles-dirt",
+      "imagePath": "/assets/tilesets/dirt-32.png",
+      "firstGid": 161,
+      "tileCount": 56
+    },
+    {
+      "id": "mountain",
+      "imageKey": "tiles-mountain",
+      "imagePath": "/assets/tilesets/mountain-transparent-32.png",
+      "firstGid": 217,
+      "tileCount": 80
+    }
+  ],
+  "layers": [
+    "ground",
+    "details",
+    "objects",
+    "abovePlayer",
+    "collision"
+  ]
+}

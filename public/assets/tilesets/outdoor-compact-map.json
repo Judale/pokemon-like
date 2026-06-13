@@ -1,0 +1,77 @@
+{
+  "grass": {
+    "gid": 1,
+    "compactFrameIndex": 0,
+    "sourceFrameIndex": 14
+  },
+  "grassAlt": {
+    "gid": 2,
+    "compactFrameIndex": 1,
+    "sourceFrameIndex": 62
+  },
+  "water": {
+    "gid": 3,
+    "compactFrameIndex": 2,
+    "sourceFrameIndex": 230
+  },
+  "waterAlt": {
+    "gid": 4,
+    "compactFrameIndex": 3,
+    "sourceFrameIndex": 286
+  },
+  "tallGrass": {
+    "gid": 5,
+    "compactFrameIndex": 4,
+    "sourceFrameIndex": 784
+  },
+  "tallGrassAlt": {
+    "gid": 6,
+    "compactFrameIndex": 5,
+    "sourceFrameIndex": 785
+  },
+  "smallGrassDetail": {
+    "gid": 7,
+    "compactFrameIndex": 6,
+    "sourceFrameIndex": 789
+  },
+  "bushTopLeft": {
+    "gid": 8,
+    "compactFrameIndex": 7,
+    "sourceFrameIndex": 1360
+  },
+  "bushTopRight": {
+    "gid": 9,
+    "compactFrameIndex": 8,
+    "sourceFrameIndex": 1361
+  },
+  "rock": {
+    "gid": 10,
+    "compactFrameIndex": 9,
+    "sourceFrameIndex": 1362
+  },
+  "bushBottomLeft": {
+    "gid": 11,
+    "compactFrameIndex": 10,
+    "sourceFrameIndex": 1376
+  },
+  "bushBottomRight": {
+    "gid": 12,
+    "compactFrameIndex": 11,
+    "sourceFrameIndex": 1377
+  },
+  "path": {
+    "gid": 13,
+    "compactFrameIndex": 12,
+    "sourceFrameIndex": 1153
+  },
+  "pathAlt": {
+    "gid": 14,
+    "compactFrameIndex": 13,
+    "sourceFrameIndex": 1168
+  },
+  "signLike": {
+    "gid": 15,
+    "compactFrameIndex": 14,
+    "sourceFrameIndex": 1504
+  }
+}

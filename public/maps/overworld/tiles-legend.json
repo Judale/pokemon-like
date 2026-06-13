@@ -1,0 +1,102 @@
+{
+  "_comment": "Référence des GIDs pour éditer les chunks manuellement. GID = firstGid + frameIndex.",
+
+  "tilesets": {
+    "tree":     { "firstGid": 1,   "tileCount": 160, "image": "/assets/tilesets/tree-transparent-32.png" },
+    "dirt":     { "firstGid": 161, "tileCount": 56,  "image": "/assets/tilesets/dirt-32.png" },
+    "mountain": { "firstGid": 217, "tileCount": 80,  "image": "/assets/tilesets/mountain-transparent-32.png" }
+  },
+
+  "tiles": {
+    "empty": 0,
+
+    "ground": {
+      "_comment": "Tuiles de sol — couche 'ground'",
+      "grass":         165,
+      "grassA":        164,
+      "grassB":        166,
+      "grassC":        167,
+      "grassFlowersA": 173,
+      "grassFlowersB": 174,
+      "grassDenseA":   181,
+      "grassDenseB":   182,
+      "grassDenseC":   183,
+      "grassPlainA":   191,
+      "grassPlainB":   192,
+      "grassPlainC":   201,
+      "grassPlainD":   202,
+      "grassPlainE":   203,
+      "grassPlainF":   204
+    },
+
+    "tallGrass": {
+      "_comment": "Herbes hautes — couche 'details' + event tall_grass",
+      "A": 271,
+      "B": 272,
+      "C": 279,
+      "D": 280
+    },
+
+    "decoration": {
+      "_comment": "Décorations non-bloquantes — couche 'details'",
+      "mushroomA": 113,
+      "mushroomB": 114,
+      "mushroomC": 115,
+      "flowerA":   268,
+      "flowerB":   269,
+      "flowerD":   273,
+      "flowerF":   277
+    },
+
+    "dirtPatch": {
+      "_comment": "Patches de terre — couche 'details', pas de collision",
+      "tallA": 137,
+      "tallB": 138,
+      "tallD": 140,
+      "tallE": 141
+    },
+
+    "tree": {
+      "_comment": "Arbres multi-tuiles — voir OBJECTS dans le script pour les compositions complètes",
+      "redTree_row0": [57, 58, 59],
+      "redTree_row1": [65, 66, 67],
+      "redTree_row2": [73, 74, 75],
+      "redTree_row3": [81, 82, 83],
+      "redTree_row4": [89, 90, 91],
+      "purplePine_row0": [1, 2, 3],
+      "purplePine_row1": [9, 10, 11],
+      "purplePine_row2": [17, 18, 19],
+      "pinkTree_row0": [97, 98, 99],
+      "pinkTree_row1": [105, 106, 107],
+      "blueBushTop":  63,
+      "blueBushBottom": 71,
+      "stump": 68
+    },
+
+    "mountain": {
+      "_comment": "Montagnes — splitY=1 donc row0→abovePlayer, row1→objects",
+      "purpleMountain_row0": [217, 218, 219],
+      "purpleMountain_row1": [225, 226, 227],
+      "pinkMountain_row0":   [241, 242, 243],
+      "pinkMountain_row1":   [249, 250, 251]
+    },
+
+    "collision": {
+      "_comment": "Couche 'collision' uniquement — 0 = libre, 1 = bloqué",
+      "free":    0,
+      "blocked": 1
+    }
+  },
+
+  "_howToEdit": [
+    "1. Ouvrez un fichier cx_cy.json (ex: 100_100.json).",
+    "2. Chaque couche (ground, details, objects, abovePlayer, collision) est une grille 16×16.",
+    "3. Chaque ligne du tableau = une ligne de tuiles dans le jeu (de gauche à droite).",
+    "4. Remplacez un 0 par un GID de ce fichier légende pour placer une tuile.",
+    "5. Pour un arbre multi-tuiles : placez les lignes dans 'objects' ou 'abovePlayer'",
+    "   ET ajoutez collision=1 sur les tuiles bloquantes (voir splitY/collisionFromY dans le script).",
+    "6. Les events se déclarent dans le tableau 'events' : { x, y, type, ... }",
+    "   où x/y sont des coordonnées LOCALES au chunk (0–15)."
+  ]
+}
+
